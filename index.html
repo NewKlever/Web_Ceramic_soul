@@ -95,17 +95,30 @@
 				</div>
 				<div class="pure-u-1 pure-u-xl-1-2 pure-u-xxl-3-5">
 					<form action="#">
-						<fieldset>
+						<fieldset class="touch__fieldset">
 							<div class="touch__input-block">
-								<label for="name">Name</label>
-								<input type="text" id="name" name="name">
+								<label class="touch__label" for="name">Name</label>
+								<input required class="touch__input" type="text" id="name" name="name"
+									placeholder="Name">
 							</div>
-							<label for="email">Email</label>
-							<input type="email" id="email" name="email">
+							<div class="touch__input-block">
+								<label class="touch__label" for="email">Email</label>
+								<input required class="touch__input" type="email" id="email" name="email"
+									placeholder="Email">
+							</div>
 						</fieldset>
+						<label class="touch__label" for="question">Your question</label>
+						<textarea required class="touch__textarea" name="question" id="question"
+							placeholder="Question"></textarea>
+						<label class="touch__label touch__check-block" for="checkbox">
+							<input required class="touch__checkbox" type="checkbox" id="checkbox" name="checkbox">
+							I agree with the <a href="#">terms</a>
+						</label>
+						<button class="btn-send touch__btn">send request</button>
 					</form>
 				</div>
 			</div>
+			<img class="touch__decor" src="/src/img/form/vase.png" alt="vase">
 		</div>
 	</section>
 	<script type="module" src="/src/js/script.js"></script>
