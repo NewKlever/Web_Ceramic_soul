@@ -18,8 +18,8 @@ try {
             clickable: true,
         },
         navigation: {
-            nextEl: ".swiper-button-next",
-            prevEl: ".swiper-button-prev",
+            nextEl: ".icon-right-open",
+            prevEl: ".icon-left-open",
         },
         breakpoints: {
             //when window width is >=1200px
@@ -28,6 +28,7 @@ try {
                 spaceBetween: 5,
             },
             1920: {
+                slidesPerView: 3,
                 spaceBetween: 35,
             }
         },
