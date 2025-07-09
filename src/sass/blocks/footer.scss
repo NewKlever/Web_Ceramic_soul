@@ -1,0 +1,106 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.footer {
+    margin-top: 95px;
+    background-color: $dark;
+    padding: 50px 0;
+    color: $light;
+
+    &__title {
+        text-align: start;
+        color: $light;
+        font-size: 16px;
+    }
+
+    &__text {
+        margin-top: 20px;
+        color: $light;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 19px;
+    }
+
+
+
+    &__footer-nav {
+        margin-top: 40px;
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        gap: 66px;
+        flex-wrap: wrap;
+    }
+
+    &__wrapper {
+        ul {
+            padding: 0;
+            list-style-type: none;
+        }
+
+        li {
+            margin-top: 20px;
+        }
+
+        li:first-child {
+            margin-top: 40px;
+        }
+    }
+
+    &__form {
+        width: 293px;
+
+        &-input {
+            margin-top: 40px;
+            color: $light;
+            background-color: $dark;
+            border: none;
+
+        }
+
+        &-input::placeholder {
+            color: $light;
+        }
+
+        &-line {
+            margin-top: 15px;
+        }
+
+        // &--color {
+        //     color: $light;
+        // }
+
+        &-btn {
+            margin-top: 20px;
+        }
+    }
+
+    &__social {
+        margin-top: 40px;
+
+        &-wrapper {
+            margin-top: 40px;
+        }
+
+        &-links {
+            color: $light;
+            font-size: 20px;
+            text-decoration: none;
+            margin-right: 14px;
+        }
+
+        &-links::before {
+            margin: 0;
+        }
+    }
+
+    &__copyright {
+        display: flex;
+        margin-top: 40px;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: normal;
+        font-style: normal;
+        justify-content: center;
+    }
+
+}
