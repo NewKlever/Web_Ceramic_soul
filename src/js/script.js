@@ -49,3 +49,25 @@ try {
         modules: [Navigation, Pagination],
     });
 } catch (e) { }
+
+try {
+    const tabs = document.querySelectorAll(".catalog__tab");
+    const contents = document.querySelectorAll(".catalog__content-items");
+
+    tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => {
+            // Видаляємо активний клас у всіх вкладках та контенту
+            tabs.forEach((t) => t.classList.remove("catalog__tab_active"));
+            contents.forEach((c) => (c.style.display = "none"));
+
+            // Додаємо активний клас до натиснутої вкладки та показуємо відповідний контент
+            tab.classList.add("catalog__tab_active");
+            contents[index].style.display = "flex";
+        });
+    });
+
+    // Показуємо перший контент при завантаженні сторінки
+    contents.forEach((c, i) => (c.style.display = i === 0 ? "flex" : "none"));
+} catch (e) { }
+
+// Зверніть увагу, що значення block (у двох місцях) можна спокійно змінити на flex, якщо це потрібно
