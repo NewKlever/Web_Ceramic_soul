@@ -23,3 +23,17 @@
     text-transform: uppercase;
     cursor: pointer;
 }
+
+@mixin angle-decoration {
+    &::before {
+        content: '';
+        width: 200px;
+        height: 200px;
+        position: absolute;
+        border-top: 1px solid #000;
+        border-left: 1px solid #000;
+        // border: 1px solid #000;
+        top: 0;
+        left: 0;
+    }
+}
