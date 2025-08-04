@@ -3,6 +3,8 @@ import "purecss/build/grids-responsive-min.css";
 
 import Swiper from 'swiper';
 import { Navigation, Pagination } from 'swiper/modules';
+import JustValidate from 'just-validate';
+
 
 import 'swiper/css';
 import 'swiper/css/navigation';
@@ -71,3 +73,49 @@ try {
 } catch (e) { }
 
 // Зверніть увагу, що значення block (у двох місцях) можна спокійно змінити на flex, якщо це потрібно
+
+try {
+    const validator = new JustValidate("form");
+    validator
+        .addField('#name', [
+            {
+                rule: 'required',
+            },
+            {
+                rule: 'minLength',
+                value: 2,
+            }
+        ])
+        .addField('#email', [
+            {
+                rule: 'required',
+            },
+            {
+                rule: 'email'
+            }
+        ])
+        .addField('#question', [
+            {
+                rule: 'required',
+            },
+            {
+                rule: 'minLength',
+                value: 5,
+            }
+        ], {
+            errorsContainer: document
+                .querySelector('#question')
+                .parentElement.querySelector('.error-message')
+        })
+        .addField('#checkbox', [
+            {
+                rule: 'required',
+            }
+        ], {
+            errorsContainer: document
+                .querySelector('#question')
+                .parentElement.parentElement.querySelector('.checkbox-error-message')
+        });
+} catch (e) {
+
+}
