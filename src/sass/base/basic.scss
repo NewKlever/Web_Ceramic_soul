@@ -35,10 +35,24 @@ img {
 html {
     font-family: "Barlow", sans-serif;
     scroll-behavior: smooth;
+    height: 100%;
 }
 
 body {
+    height: 100%;
     background-color: $light;
+    display: flex;
+    flex-direction: column;
+
+    section {
+        flex: 1 0 auto;
+    }
+}
+
+footer {
+    flex-shrink: 0;
+    position: relative;
+    clear: both;
 }
 
 .container {
